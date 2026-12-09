@@ -1,0 +1,5 @@
+name: last30days_research
+title: Last 30 Days Research
+description: Research a topic across recent web, social, community, video, market, and primary sources within an exact 30-day window, with clustered evidence and source coverage.
+category: Work and knowledge
+include_in_prompt: false

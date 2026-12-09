@@ -1,0 +1,8 @@
+name: pdf_document_checks
+title: PDF Document Checks
+description: Add PDF operation, form, preservation, and validation checks to the documents skill when reading, creating, merging, splitting, extracting from, or filling PDF files.
+category: Work and knowledge
+include_in_prompt: true
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5

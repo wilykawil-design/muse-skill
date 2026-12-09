@@ -1,0 +1,8 @@
+name: docx_word_checks
+title: DOCX Word Checks
+description: Add DOCX-specific creation, structure, and package validation checks to the documents skill when making or editing Word .docx or .dotx files.
+category: Work and knowledge
+include_in_prompt: true
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5

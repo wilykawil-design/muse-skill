@@ -1,0 +1,5 @@
+name: nuwa_perspective_distiller
+title: Nuwa Perspective Distiller
+description: Distill a public figure or domain expert's mental models, decision heuristics, values, and expression patterns into a sourced perspective skill.
+category: Work and knowledge
+include_in_prompt: false

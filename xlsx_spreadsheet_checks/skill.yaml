@@ -1,0 +1,5 @@
+name: xlsx_spreadsheet_checks
+title: XLSX Spreadsheet Checks
+description: Add XLSX-specific formula, preservation, recalculation, chart, and validation checks to the documents skill when creating or editing spreadsheet files.
+category: Work and knowledge
+include_in_prompt: true

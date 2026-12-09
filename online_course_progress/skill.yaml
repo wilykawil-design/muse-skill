@@ -1,0 +1,24 @@
+name: online_course_progress
+title: Online Course Progress
+description: Advance an online course through its non-assessment material with verified progress when the user shares a training or LMS link.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-60844b64-fa56-6dcf-a6ee-1150c2ad38ff
+  - message:c94afcbe-1af3-47ba-aa50-5ba9c5b286d8
+  - message:assistant-msg-bcb09b71-d793-c9f0-8d1c-2337c685364a
+  - message:7412ea3c-14a4-4203-b166-a8011b559cd6
+  - message:18002cb6-3675-4d71-94f6-37b052331fea
+  - message:assistant-msg-9f8af07c-42cb-ec6d-1c0f-5446767ed236
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every online course task states the non-assessment and assessment split up front, reports only platform verified percentages, and draws no user complaint about slowness or a stuck percentage. A window with no course task is inconclusive rather than a pass.
+    window_days: 14
+  needs_review: false
+  rationale: 'Course work recurred across four trainings in the window and produced the same friction each time. One course was still waiting on enrollment verification with no way to open material (message:assistant-msg-60844b64-fa56-6dcf-a6ee-1150c2ad38ff). The assessment boundary only became salient at a pre test, where the user insisted the assistant do it anyway (message:c94afcbe-1af3-47ba-aa50-5ba9c5b286d8). Ten videos were opened at double speed but server side completion stayed unverified after the session was lost (message:assistant-msg-bcb09b71-d793-c9f0-8d1c-2337c685364a), and the user complained about slowness (message:7412ea3c-14a4-4203-b166-a8011b559cd6) and a percentage stuck at 17 percent (message:18002cb6-3675-4d71-94f6-37b052331fea) before the explanation arrived. Skill and connector search found no existing LMS or course progress guidance. This skill codifies the missing contract: check enrollment first, state the split up front, verify completion on the platform per item, narrate long items before the percentage moves, and stop cleanly on skip or switch, as the successful verified run to 75 percent shows the reporting shape that works (message:assistant-msg-9f8af07c-42cb-ec6d-1c0f-5446767ed236).'
+  review_after: 2026-12-17T08:31:38.182188+00:00
+  reviewed_at: 2026-12-03T08:31:38.182188+00:00
+  run_id: sirun_e3a92c7ec9614c7db84774a03b991508

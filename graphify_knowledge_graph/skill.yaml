@@ -1,0 +1,5 @@
+name: graphify_knowledge_graph
+title: Graphify Knowledge Graph
+description: Build and query a persistent knowledge graph for a codebase or document corpus when architecture, dependencies, or cross-file relationships matter.
+category: Work and knowledge
+include_in_prompt: true

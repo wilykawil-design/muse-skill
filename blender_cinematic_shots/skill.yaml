@@ -1,0 +1,5 @@
+name: blender_cinematic_shots
+title: Blender Cinematic Shots
+description: Plan and build short Blender or motion-graphic shots with reference-frame approval, shot briefs, test-frame gates, and render checks.
+category: Design
+include_in_prompt: false

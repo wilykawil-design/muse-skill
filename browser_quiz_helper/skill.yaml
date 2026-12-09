@@ -1,0 +1,5 @@
+name: browser_quiz_helper
+title: Browser Quiz Helper
+description: Enter authorized exam questions and advance non-assessment LMS material in Chrome with pilot checks, counted batches, checkpoints, and final reconciliation.
+category: Work and knowledge
+include_in_prompt: false

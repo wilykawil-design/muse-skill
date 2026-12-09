@@ -1,0 +1,5 @@
+name: token-saver
+title: Token Saver
+description: Save context and output tokens with graph-first lookup, compact tool results, concise answers, minimal code changes, and focused task context.
+category: Work and knowledge
+include_in_prompt: true

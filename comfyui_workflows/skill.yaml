@@ -1,0 +1,5 @@
+name: comfyui_workflows
+title: ComfyUI Workflows
+description: Plan, build, review, and run ComfyUI image, video, audio, and 3D workflows with capability, rights, reproducibility, and QA checks.
+category: Design
+include_in_prompt: false
